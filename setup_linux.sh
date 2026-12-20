@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
-# Bash autocomplete setup for WSL Ubuntu. Run after wsl-setup.sh. Safe to re-run.
-# Usage: bash setup_wsl.sh
+# Bash autocomplete setup for Debian/Ubuntu (WSL, desktop or server). Safe to re-run.
+# Usage: bash setup_linux.sh
 set -euo pipefail
 cd "$(dirname "$0")"
 
 log() { printf '\n\033[1;34m==> %s\033[0m\n' "$*"; }
 
 log "Installing bash-completion"
-sudo DEBIAN_FRONTEND=noninteractive apt-get install -y bash-completion curl xz-utils
+sudo DEBIAN_FRONTEND=noninteractive apt-get install -y bash-completion curl xz-utils fzf
 
 log "Installing ble.sh (suggestions and syntax highlighting)"
 tmp=$(mktemp -d)
@@ -34,7 +34,7 @@ gen uv  uv generate-shell-completion bash
 gen uvx uvx --generate-shell-completion bash
 gen fnm fnm completions --shell bash
 gen rg  rg --generate complete-bash
-# Ubuntu names these fdfind and batcat; wsl-setup.sh links them as fd and bat.
+# Ubuntu names these fdfind and batcat; skipped unless linked as fd and bat.
 gen fd  sh -c 'fdfind --gen-completions bash; echo "complete -F _fdfind -o nosort -o bashdefault -o default fd"'
 gen bat printf '. /usr/share/bash-completion/completions/batcat\ncomplete -F _bat bat\n'
 

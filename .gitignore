@@ -1,2 +1,4 @@
 powerlevel10k/*
 .Brewfile.lock.json
+.env
+.custom
