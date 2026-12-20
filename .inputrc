@@ -1,0 +1,16 @@
+# Readline settings (bash and anything else that uses readline).
+$include /etc/inputrc
+
+# Tab completion
+set completion-ignore-case on        # cd docu<Tab> -> Documents
+set completion-map-case on           # treat - and _ as equal
+set show-all-if-ambiguous on         # list matches on the first Tab
+set mark-symlinked-directories on
+set colored-stats on                 # color matches by file type
+set colored-completion-prefix on     # highlight the part already typed
+set skip-completed-text on
+set bell-style none
+
+# Up/Down search history for lines starting with what you've typed
+"\e[A": history-search-backward
+"\e[B": history-search-forward

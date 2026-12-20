@@ -1,0 +1,12 @@
+# ble.sh settings: fish-style suggestions and syntax highlighting for bash.
+# Suggestions appear in grey as you type: Right arrow or End accepts all,
+# Ctrl+Right accepts one word.
+
+# fzf: Ctrl+R history, Ctrl+T files, Alt+C cd, **<Tab> fuzzy completion.
+# These replace the plain fzf scripts, which don't work well under ble.sh.
+_ble_contrib_fzf_base=/usr/share/doc/fzf/examples   # Ubuntu's fzf package
+ble-import -d integration/fzf-completion
+ble-import -d integration/fzf-key-bindings
+
+# Don't print "[ble: exit N]" after failed commands.
+bleopt exec_errexit_mark=
