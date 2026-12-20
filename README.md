@@ -7,5 +7,5 @@ Works on WSL, desktop and servers. Run `bash setup_linux.sh` and open a new term
 - Up/Down search history for what you've typed so far.
 - fzf: Ctrl+R history, Ctrl+T files, Alt+C cd, `**<Tab>` fuzzy paths.
 - Julia via juliaup (`julia`, `juliaup update`).
-- Completions for gh, uv, uvx, fnm, rg, juliaup, fd and bat. Re-run the script after updating them.
+- Completions for gh, uv, uvx, fnm, rg, fd and bat. Re-run the script after updating them.
 - A single-line starship prompt.

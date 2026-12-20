@@ -39,7 +39,6 @@ gen uv  uv generate-shell-completion bash
 gen uvx uvx --generate-shell-completion bash
 gen fnm fnm completions --shell bash
 gen rg  rg --generate complete-bash
-gen juliaup juliaup completions bash
 # Ubuntu names these fdfind and batcat; skipped unless linked as fd and bat.
 gen fd  sh -c 'fdfind --gen-completions bash; echo "complete -F _fdfind -o nosort -o bashdefault -o default fd"'
 gen bat printf '. /usr/share/bash-completion/completions/batcat\ncomplete -F _bat bat\n'
